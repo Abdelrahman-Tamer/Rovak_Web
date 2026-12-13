@@ -1,0 +1,6 @@
+{
+  "name": "Rovak — Career Intelligence",
+  "description": "Signal, not noise. Editorial-grade mobile career intelligence for Egypt, MENA, and Global Remote engineers with 11-source aggregation, zero-fabrication CV tailoring, and on-device ATS A4 PDF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

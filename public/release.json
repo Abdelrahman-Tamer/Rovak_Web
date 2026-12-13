@@ -1,0 +1,16 @@
+{
+  "status": "preparing_signed_release",
+  "version": "v1.1.0",
+  "publishedAt": null,
+  "minAndroid": "Android 7.0+",
+  "iosStatus": "coming_soon",
+  "arm64": null,
+  "armv7": null,
+  "checksumsUrl": null,
+  "releaseUrl": "https://github.com/Abdelrahman-Tamer/Rovak_Web/releases",
+  "notes": [
+    "Signed Production Release v1.1.0 Preparing — Available Shortly.",
+    "Live 5-feed ATS & remote Career Radar (Greenhouse, Lever, RemoteOK, Remotive, Arbeitnow) + planned MENA adapters",
+    "Verified Telegram bot handshake, server-side Gemini Flash CV Studio, and instant account deletion"
+  ]
+}
