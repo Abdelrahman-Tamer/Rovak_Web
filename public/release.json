@@ -1,16 +1,27 @@
 {
-  "status": "preparing_signed_release",
+  "status": "ready",
   "version": "v1.1.0",
-  "publishedAt": null,
+  "publishedAt": "2026-12-13T11:12:22Z",
   "minAndroid": "Android 7.0+",
   "iosStatus": "coming_soon",
-  "arm64": null,
-  "armv7": null,
-  "checksumsUrl": null,
-  "releaseUrl": "https://github.com/Abdelrahman-Tamer/Rovak_Web/releases",
+  "arm64": {
+    "url": "https://github.com/Abdelrahman-Tamer/Rovak_Web/releases/download/v1.1.0/Rovak-arm64-v8a.apk",
+    "sizeBytes": 25097004,
+    "sizeMb": "23.9 MB",
+    "sha256": "5aa04afa637b5e9e823c4bd06ea43702710da9c8384ecc1e3466bf48ad9edb9f"
+  },
+  "armv7": {
+    "url": "https://github.com/Abdelrahman-Tamer/Rovak_Web/releases/download/v1.1.0/Rovak-armeabi-v7a.apk",
+    "sizeBytes": 23519784,
+    "sizeMb": "22.4 MB",
+    "sha256": "4c109dd78b9e5aafbea8d7dc70bad669f2ead57fd734249efba44721486fe0c6"
+  },
+  "checksumsUrl": "https://github.com/Abdelrahman-Tamer/Rovak_Web/releases/download/v1.1.0/SHA256SUMS.txt",
+  "releaseUrl": "https://github.com/Abdelrahman-Tamer/Rovak_Web/releases/tag/v1.1.0",
   "notes": [
-    "Signed Production Release v1.1.0 Preparing — Available Shortly.",
-    "Live 5-feed ATS & remote Career Radar (Greenhouse, Lever, RemoteOK, Remotive, Arbeitnow) + planned MENA adapters",
-    "Verified Telegram bot handshake, server-side Gemini Flash CV Studio, and instant account deletion"
+    "Live Career Radar synced across 5 ATS and remote feeds (Greenhouse, Lever, RemoteOK, Remotive, Arbeitnow)",
+    "Zero-fabrication CV Studio powered by Gemini Flash with on-device PDF and DOCX Master CV parsing",
+    "On-device Voice Refine, 7-tone bilingual Cover Letters, and A4 ATS PDF export (Swiss Minimal, Executive Clean, Modern Tech)",
+    "Chronological Career Pipeline, verified Telegram alerts, and Supabase cloud sync with instant account deletion"
   ]
 }
